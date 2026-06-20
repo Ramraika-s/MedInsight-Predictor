@@ -1,0 +1,36 @@
+# Ignore the raw datasets
+data/*.csv
+
+# Ignore the compiled ML models and scalers
+models/*.pkl
+models/*.joblib
+models/scalers/*.joblib
+
+# Ignore the local LLM files
+llm_models/*.gguf
+
+# Ignore Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs and Reports
+*.log
+*.pdf
+
+.directory

@@ -1,4 +1,4 @@
-# 🩺 MedInsight Predictor (v2.0 Enterprise)
+# 🩺 MedInsight Predictor
 
 **MedInsight Predictor** is a highly secure, privacy-first, full-stack machine learning diagnostic web application. It handles multi-disease diagnostic screening, provides advanced local explainable AI (XAI) mapping, and performs offline clinical text summarization using state-of-the-art language models.
 

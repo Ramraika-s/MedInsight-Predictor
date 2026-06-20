@@ -1,0 +1,7 @@
+{
+  "cardiovascular": 0.18,
+  "diabetes": 0.21,
+  "kidney": 0.1,
+  "liver": 0.33,
+  "breast_cancer": 0.15
+}
